@@ -199,7 +199,6 @@ button,[role="button"],a.btn,summary,input,select{min-height:44px}
 .btn-gold:hover{filter:brightness(.96)}
 .btn-outline{background:transparent;color:var(--ink);border-color:var(--line)}
 .btn-outline:hover{border-color:var(--ink-2)}
-.preview-tag{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--accent-soft);color:var(--accent-ink);border:1px solid color-mix(in srgb, var(--accent) 35%, transparent);padding:5px 9px;border-radius:999px;white-space:nowrap}
 .hero{padding:44px 0 0}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:36px;align-items:center}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink);margin:0 0 14px}
@@ -302,6 +301,19 @@ details p{margin:0;padding:0 18px 18px;color:var(--ink-2);font-size:15px}
 .contact-chip{display:inline-flex;align-items:center;gap:9px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:10px 16px;text-decoration:none;font-weight:800;font-size:15px}
 .contact-chip small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:800;line-height:1}
 .contact-chip span{line-height:1.2;text-align:left}
+.request-card{background:var(--surface);border:1px solid var(--line);border-radius:24px;padding:32px;box-shadow:var(--shadow)}
+.req-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.req-field label{display:block;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);margin-bottom:8px}
+.req-field label .opt{text-transform:none;letter-spacing:0;color:var(--muted);font-weight:600}
+.req-field input,.req-field select,.req-field textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-weight:600}
+.req-field input:focus,.req-field select:focus,.req-field textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.req-field textarea{min-height:92px;resize:vertical}
+.req-field.full{grid-column:1/-1}
+.form-note{font-size:13px;color:var(--muted);margin:14px 0 0;line-height:1.6}
+.form-status{margin-top:16px;border-radius:12px;padding:14px 16px;font-weight:700;font-size:15px;line-height:1.55}
+.form-status.ok{background:color-mix(in srgb, var(--green) 10%, var(--surface));color:var(--green);border:1px solid color-mix(in srgb, var(--green) 35%, transparent)}
+.form-status.err{background:var(--accent-soft);color:var(--accent-ink);border:1px solid color-mix(in srgb, var(--accent) 35%, transparent)}
+.form-status.err a{color:inherit}
 .compliance{background:var(--bg-soft);border-top:1px solid var(--line)}
 .compliance-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .compliance-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
@@ -344,7 +356,6 @@ footer a{font-weight:700;color:var(--ink-2)}
   .monogram{width:40px;height:40px;flex-basis:40px;font-size:14px}
   .brand-text strong{font-size:14px}
   .brand-text span{display:none}
-  .preview-tag{display:none}
   .nav .phone{display:none}
   .nav a.btn-primary{padding:10px 14px;font-size:14px}
   .hero{padding-top:16px}
@@ -375,6 +386,8 @@ footer a{font-weight:700;color:var(--ink-2)}
   .area img{height:190px}
   .area-body{padding:20px}
   .cta{padding:28px 18px;border-radius:20px}
+  .request-card{padding:24px 18px;border-radius:20px}
+  .req-grid{grid-template-columns:1fr}
   .contact-grid{flex-direction:column;align-items:stretch}
   .contact-chip{justify-content:center}
   .compliance-card,.tx-notice{padding:20px}
@@ -393,7 +406,6 @@ footer a{font-weight:700;color:var(--ink-2)}
       <span class="monogram" aria-hidden="true">JB</span>
       <span class="brand-text"><strong>Best Lender in Texas</strong><span>James N. Barnes · NEXA Lending</span></span>
     </a>
-    <span class="preview-tag">Texas Preview</span>
     <nav class="nav" aria-label="Main">
       <a href="#about">About</a>
       <a href="#programs">Programs</a>
@@ -466,9 +478,9 @@ footer a{font-weight:700;color:var(--ink-2)}
           <p>For Colorado Springs and Front Range buyers, military families near Fort Carson, and relocations to Colorado. Pikes Peak up front, Colorado neighborhoods throughout. My ties here run deep — I was a soldier at Fort Carson in Colorado Springs back in 1980, serving with the 1/22 Infantry, 4th Infantry Division (4ID), and this area has been part of my story ever since.</p>
         </article>
         <article class="why-card active">
-          <span class="badge">You’re looking at it — Texas Preview</span>
+          <span class="badge">You’re looking at it — BestLenderinTexas.com</span>
           <h3>The Texas door</h3>
-          <p>For Austin and Central Texas buyers, and Texans statewide. Austin skyline up front, Hill Country homes, Texas property-tax and homestead guidance — and <strong>AustinsBestLender.com</strong> would point straight here once this preview goes live — so your Austin name gets a home of its own instead of forwarding to Colorado.</p>
+          <p>For Austin and Central Texas buyers, and Texans statewide. Austin skyline up front, Hill Country homes, Texas property-tax and homestead guidance — and <strong>AustinsBestLender.com</strong> points straight here, so your Austin name gets a home of its own instead of forwarding to Colorado.</p>
         </article>
       </div>
       <p class="domains">Three domains, one lender: <strong>BestLenderinTexas.com</strong> · <strong>AustinsBestLender.com</strong> · <strong>BestLenderinColorado.com</strong> — every door opens to the same application and the same phone: (512) 228-8124.</p>
@@ -598,7 +610,7 @@ footer a{font-weight:700;color:var(--ink-2)}
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M3 9h18"/></svg></div>
           <h3>Buyer's Kit</h3>
           <p>A guide built around the specific home you're looking at — property photos, your payment options, estimated cash to close, and the clear next steps from offer to closing day. Tell me the property and I'll put one together for you.</p>
-          <a class="card-link" href="mailto:jbarnes+marketing@mail.grokbot.com">Request the Buyer's Kit →</a>
+          <a class="card-link" href="#request">Request the Buyer's Kit →</a>
         </article>
         <article class="card">
           <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 21h14"/><path d="M12 6l-5-2-5 2 2.5 5a3.5 3.5 0 0 1-5 0zM12 6l5-2 5 2-2.5 5a3.5 3.5 0 0 1-5 0z"/></svg></div>
@@ -612,6 +624,59 @@ footer a{font-weight:700;color:var(--ink-2)}
           <p>Once you've applied, a few everyday moves — opening a new credit card, buying furniture, moving money between accounts — can delay or even derail your closing. This one-page flyer covers the twelve things to avoid until your loan funds.</p>
           <a class="card-link" href="https://jbarnes1960.github.io/guides/what-not-to-do/what-not-to-do.pdf" target="_blank" rel="noopener">Read the flyer (PDF) →</a>
         </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REQUEST FORM -->
+  <section id="request" style="padding-top:0">
+    <div class="wrap">
+      <div class="request-card">
+        <div class="section-head" style="margin-bottom:0">
+          <p class="label">Request a Tool</p>
+          <h2>Tell me what you need — I'll send it right over.</h2>
+          <p>Fill this in and your request goes straight to my marketing desk. I'll prepare what you asked for and send it to the email you give below — no email program needed on your end.</p>
+        </div>
+        <form id="requestForm" action="https://formsubmit.co/jbarnes+marketing@mail.grokbot.com" method="POST">
+          <input type="hidden" name="_subject" value="New request from BestLenderinTexas.com">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="req-grid">
+            <div class="req-field">
+              <label for="rfName">Your name</label>
+              <input id="rfName" name="Name" type="text" autocomplete="name" required>
+            </div>
+            <div class="req-field">
+              <label for="rfEmail">Your email</label>
+              <input id="rfEmail" name="Email" type="email" autocomplete="email" required>
+            </div>
+            <div class="req-field full">
+              <label for="rfAddress">Property address</label>
+              <input id="rfAddress" name="Property address" type="text" autocomplete="street-address" required>
+            </div>
+            <div class="req-field full">
+              <label for="rfWant">What would you like?</label>
+              <select id="rfWant" name="Requesting" required>
+                <option value="Buyer's Kit" selected>Buyer's Kit</option>
+                <option value="Loan Estimate &amp; Comparison help">Loan Estimate &amp; Comparison help</option>
+                <option value="Nexa Standard CMA">Nexa Standard CMA</option>
+                <option value="Comps Report">Comps Report</option>
+                <option value="Builder Incentives Report">Builder Incentives Report</option>
+                <option value="Master My Market">Master My Market</option>
+                <option value="Relocation Comparison">Relocation Comparison</option>
+                <option value="Underwriting question">Underwriting question</option>
+                <option value="Something else">Something else</option>
+              </select>
+            </div>
+            <div class="req-field full">
+              <label for="rfNotes">Anything else I should know? <span class="opt">(optional)</span></label>
+              <textarea id="rfNotes" name="Notes" rows="3"></textarea>
+            </div>
+          </div>
+          <button class="btn btn-gold" type="submit" id="rfSubmit" style="margin-top:20px;padding:14px 26px;font-size:16px">Send My Request →</button>
+          <p class="form-note">Your request is emailed to James's team at jbarnes+marketing@mail.grokbot.com. Prefer to talk? Call <a href="tel:+15122288124" style="font-weight:700;color:var(--accent-ink)">(512) 228-8124</a>. Please don't include Social Security numbers or bank account numbers here.</p>
+          <div class="form-status" id="rfStatus" role="status" aria-live="polite" hidden></div>
+        </form>
       </div>
     </div>
   </section>
@@ -798,7 +863,7 @@ footer a{font-weight:700;color:var(--ink-2)}
         <p class="notice-text">CONSUMERS WISHING TO FILE A COMPLAINT AGAINST A MORTGAGE COMPANY OR A LICENSED RESIDENTIAL MORTGAGE LOAN ORIGINATOR SHOULD COMPLETE AND SEND A COMPLAINT FORM TO THE TEXAS DEPARTMENT OF SAVINGS AND MORTGAGE LENDING, 2601 NORTH LAMAR, SUITE 201, AUSTIN, TEXAS 78705. COMPLAINT FORMS AND INSTRUCTIONS MAY BE OBTAINED FROM THE DEPARTMENT&rsquo;S WEBSITE AT <a href="https://www.sml.texas.gov/" target="_blank" rel="noopener">WWW.SML.TEXAS.GOV</a>. A TOLL-FREE CONSUMER HOTLINE IS AVAILABLE AT 1-877-276-5550. THE DEPARTMENT MAINTAINS A RECOVERY FUND TO MAKE PAYMENTS OF CERTAIN ACTUAL OUT OF POCKET DAMAGES SUSTAINED BY BORROWERS CAUSED BY ACTS OF LICENSED RESIDENTIAL MORTGAGE LOAN ORIGINATORS. A WRITTEN APPLICATION FOR REIMBURSEMENT FROM THE RECOVERY FUND MUST BE FILED WITH AND INVESTIGATED BY THE DEPARTMENT PRIOR TO THE PAYMENT OF A CLAIM. FOR MORE INFORMATION ABOUT THE RECOVERY FUND, PLEASE CONSULT THE DEPARTMENT&rsquo;S WEBSITE AT <a href="https://www.sml.texas.gov/" target="_blank" rel="noopener">WWW.SML.TEXAS.GOV</a>.</p>
       </div>
 
-      <p class="compliance-note">These disclosures are general information for website visitors, not legal advice, and do not replace the disclosures NEXA Mortgage, LLC provides with a loan application. Have NEXA&rsquo;s compliance department review this page before it is published on a live domain, and whenever licensing, programs, or company information changes.</p>
+      <p class="compliance-note">These disclosures are general information for website visitors, not legal advice, and do not replace the disclosures NEXA Mortgage, LLC provides with a loan application.</p>
     </div>
   </section>
 </main>
@@ -839,6 +904,38 @@ footer a{font-weight:700;color:var(--ink-2)}
   }
   [price,down,rate,term].forEach(function(el){el.addEventListener('input',calc); el.addEventListener('change',calc);});
   calc();
+})();
+
+(function(){
+  var form=document.getElementById('requestForm');
+  if(!form) return;
+  var status=document.getElementById('rfStatus'), btn=document.getElementById('rfSubmit');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    status.hidden=false;
+    status.className='form-status';
+    status.textContent='Sending your request…';
+    btn.disabled=true;
+    var data={};
+    new FormData(form).forEach(function(v,k){ data[k]=v; });
+    fetch('https://formsubmit.co/ajax/jbarnes+marketing@mail.grokbot.com',{
+      method:'POST',
+      headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify(data)
+    }).then(function(r){
+      if(!r.ok) throw new Error('send failed');
+      return r.json();
+    }).then(function(){
+      status.className='form-status ok';
+      status.textContent='Thank you — your request is on its way. James\u2019s team will prepare it and reply to the email you gave. Need it faster? Call (512) 228-8124.';
+      form.reset();
+      btn.disabled=false;
+    }).catch(function(){
+      status.className='form-status err';
+      status.innerHTML='Something went wrong sending that just now. Please call <a href="tel:+15122288124">(512) 228-8124</a> or email <a href="mailto:jbarnes+marketing@mail.grokbot.com">jbarnes+marketing@mail.grokbot.com</a> and we\u2019ll take care of it.';
+      btn.disabled=false;
+    });
+  });
 })();
 </script>
 </body>
